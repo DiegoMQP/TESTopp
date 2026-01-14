@@ -1,0 +1,12 @@
+com\tecminuevos\controlador\ControladorVentas.class
+com\tecminuevos\vista\VentanaPrincipal.class
+com\tecminuevos\modelo\VehiculoNuevo.class
+com\tecminuevos\vista\DialogoExtras.class
+com\tecminuevos\modelo\Vehiculo.class
+com\tecminuevos\modelo\Extra.class
+com\tecminuevos\servicios\BaseDatos.class
+com\tecminuevos\App.class
+com\tecminuevos\servicios\RepositorioVehiculos.class
+com\tecminuevos\servicios\GeneradorPDF.class
+com\tecminuevos\modelo\Ticket.class
+com\tecminuevos\modelo\VehiculoSeminuevo.class
